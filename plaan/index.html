@@ -11,11 +11,11 @@
 		<meta property="og:title" content=".plaan" />
 <meta property="og:description" content=".plan This is a plan to &ldquo;keep me honest&rdquo; with the for-fun projects and stay on task.
 &hellip; obviously; it&rsquo;s not what I do for a day job &hellip; that&rsquo;s always been under NDA like stuff &hellip;
- pb is the big deal - and it&rsquo;s stressing me out a lot of this relates to that, but, i&rsquo;ve been trying to avoid getting bogged down eel_pit and recook are the end-goals but i&rsquo;m not there yet  pal / dekact  verb to check/merge workflows  uvpal  merge this into pal  versions  tag with fi{date} when ci passes for pal  ." />
+ pb is the big deal - and it&rsquo;s stressing me out a lot of this relates to that, but, i&rsquo;ve been trying to avoid getting bogged down eel_pit and recook are the end-goals but i&rsquo;m not there yet  blog-cron  uvscrape branch works; merge/adapt that into default  prhg / check the slop check the slop to see it it works" />
 <meta property="og:type" content="article" />
 <meta property="og:url" content="https://peterlavalle.github.io/plaan/" /><meta property="article:section" content="" />
-<meta property="article:published_time" content="2026-11-22T00:00:00+00:00" />
-<meta property="article:modified_time" content="2026-11-22T00:00:00+00:00" />
+<meta property="article:published_time" content="2026-11-30T00:00:00+00:00" />
+<meta property="article:modified_time" content="2026-11-30T00:00:00+00:00" />
 
 
 	<link rel="stylesheet" href="/css/bundle.css">
@@ -99,7 +99,7 @@ if (!doNotTrack) {
 		<div class="single block">
 			<article class="entry">
 	<div class="entry__meta meta mb">
-	<time class="entry__meta-published meta-published" datetime="2026-11-22T00:00:00Z">November 22, 2026</time>
+	<time class="entry__meta-published meta-published" datetime="2026-11-30T00:00:00Z">November 30, 2026</time>
 	</div>
 				<h1 class="entry__title">.plaan</h1>
 				<div class="entry__content"><h1 id="plan">.plan</h1>
@@ -110,240 +110,42 @@ if (!doNotTrack) {
 <li>a lot of this relates to that, but, i&rsquo;ve been trying to avoid getting bogged down</li>
 <li>eel_pit and recook are the end-goals but i&rsquo;m not there yet</li>
 </ul>
-<h2 id="pal-">pal /</h2>
-<h3 id="dekact">dekact</h3>
+<h2 id="blog-cron">blog-cron</h2>
 <ul>
-<li>verb to check/merge workflows</li>
+<li>uvscrape branch works; merge/adapt that into default</li>
 </ul>
-<h3 id="uvpal">uvpal</h3>
+<h2 id="prhg--check-the-slop">prhg / check the slop</h2>
+<p>check the slop to see it it works</p>
+<h2 id="pb_damphe--dampbe---pb-based-encoder">pb_damphe / dampbe - pb based encoder</h2>
+<blockquote>
+<p>hoping for mid-December</p>
+</blockquote>
+<h3 id="back-pedaling">back pedaling</h3>
 <ul>
-<li>merge this into pal</li>
+<li>push things toawrds using context instead of root</li>
+<li>purge the monadic chaining in favour of if/else macros</li>
 </ul>
-<h3 id="versions">versions</h3>
+<h3 id="working">working</h3>
 <ul>
-<li>tag with fi{date} when ci passes for pal</li>
+<li>basic tests work</li>
+<li>nested objects &hellip; are fine &hellip; just not great</li>
+<li>empty containers work</li>
+<li>saving pointers works</li>
 </ul>
-<h2 id="plan-issues">.plan issues</h2>
-<p>something like; <a href="https://codeberg.org/api/v1/users/paintgoblin/repos?limit=50">https://codeberg.org/api/v1/users/paintgoblin/repos?limit=50</a></p>
-<p>&hellip; but retyped &hellip;</p>
-<p>compute/scan for any/all non-parent repos with open issues and list them into a markdown table for the blog&rsquo;s .plan</p>
-<table>
-<thead>
-<tr>
-<th>repo</th>
-<th>issue</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td>foo</td>
-<td>3 issues</td>
-</tr>
-<tr>
-<td></td>
-<td><a href="line.to/foo/issue/312">eat a cake</a></td>
-</tr>
-</tbody>
-</table>
-<p>&hellip; and maybe use mako templates in peterblog &hellip;</p>
-<h2 id="spood-state">spood state</h2>
-<p>separate config/state .yaml files
-assume matching project names and allow key:val usernames</p>
-<h2 id="clang-container">clang container</h2>
+<h3 id="needed">needed</h3>
 <ul>
-<li>clang container and tests; something to work with clang</li>
+<li>pass shared_ptr / vector test</li>
+<li>implement list tests</li>
+<li>emplace/allocate inhume&lt;&gt;exhume&lt;&gt; ad-hoc traits</li>
 </ul>
-<h2 id="pre-commit-check-method-for-hg">pre-commit check method for hg</h2>
+<h2 id="pchg--pre-commit-hooks-for-hg">pchg / pre-commit hooks for hg</h2>
 <ul>
 <li>rewrote what i had to be just a test</li>
 <li>&hellip; so &hellip; pass the test</li>
 <li>&hellip; and workout how to shelve things &hellip; and all the other stuff</li>
-<li>also; add transclude as my first hook!</li>
+<li>also; add transclude as hook</li>
 </ul>
-<h2 id="tuff">tuff</h2>
-<ul>
-<li>finish poly glot rewrite</li>
-<li>extract CTEs or delete the CTE folder
-<ul>
-<li>loop each <code>sql/*.sql</code></li>
-<li>extract each cte</li>
-<li>diff/merge it into <code>sql/cte/*.sql</code></li>
-</ul>
-</li>
-<li>detect usage things
-<ul>
-<li>when the body queries from a CTE name</li>
-<li>when the body defined a CTE name</li>
-<li>unused CTEs in a script</li>
-</ul>
-</li>
-<li>construct a pre-commit task</li>
-<li>integrate python linters and formatters
-<ul>
-<li>sqlglot seems to start this</li>
-</ul>
-</li>
-<li>allow/do &ldquo;live mode&rdquo; switch</li>
-<li>cte folder out of source?</li>
-</ul>
-<h2 id="pb_damphe--dampbe---pb-based-encoder">pb_damphe / dampbe - pb based encoder</h2>
-<p>just do repacking</p>
-<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4"><code class="language-yaml" data-lang="yaml"><span style="color:#f92672">header</span>:
-  <span style="color:#f92672">root</span>: { <span style="color:#ae81ff">guid }</span>
-<span style="color:#f92672">packed</span>:
-  { <span style="color:#f92672">guid }</span>: !<span style="color:#ae81ff">class</span>
-    <span style="color:#f92672">key</span>: <span style="color:#ae81ff">val</span>
-    <span style="color:#f92672">ref_to_local_object</span>: <span style="color:#ae81ff">guid</span>
-    <span style="color:#f92672">something_that_is_foreign</span>: !<span style="color:#ae81ff">guid guid</span>
-  { <span style="color:#f92672">guid2 }</span>: <span style="color:#ae81ff">...</span>
-</code></pre></div><p>i&rsquo;d like to do this in palyml this time</p>
-<h2 id="pb---more">pb - more</h2>
-<ul>
-<li>pbentt; whatever for components
-<ul>
-<li>make pb/pbd/dampbe work for entt stuff (somehow)</li>
-<li>this&rsquo;ll mean &hellip; reconciling the unstable address of components and other headaches</li>
-<li>&hellip; then dear will work - right?</li>
-</ul>
-</li>
-<li>pbdear;
-<ul>
-<li>redork a pb inspector and stuff</li>
-<li>fixup the sd demo app thing so it works with pb</li>
-<li>get the widgets all happy again and saving and loading</li>
-</ul>
-</li>
-</ul>
-<h2 id="blog">blog</h2>
-<ul>
-<li>finish slide-cast about fips</li>
-<li>write pycode post or slide-cast</li>
-<li>nival post or something</li>
-<li>forgejo local actions post</li>
-</ul>
-<h2 id="spood-sshd">spood sshd</h2>
-<p>allow push-to-spood</p>
-<ul>
-<li>need locks
-<ul>
-<li>use uvpal/pal</li>
-</ul>
-</li>
-<li>simple sshd server</li>
-<li>on push git
-<ul>
-<li>check key/project</li>
-<li>forward to codeberg on spood&rsquo;s key</li>
-</ul>
-</li>
-<li>on push hg
-<ul>
-<li>check key/project</li>
-<li>forward to sr.ht on spood&rsquo;s key</li>
-<li>at exit; launch a synch thread</li>
-</ul>
-</li>
-</ul>
-<h2 id="spood-webhooks">spood webhooks</h2>
-<ul>
-<li>get/check spood file locking
-<ul>
-<li>use uvpal/pal</li>
-</ul>
-</li>
-<li>do webhooks from sr.ht</li>
-</ul>
-<h3 id="webhooks">webhooks</h3>
-<h4 id="test-of-web">test of web</h4>
-<ul>
-<li>make python web server; just log requests to file</li>
-<li>make it public</li>
-<li>configure sr.ht to point to the service and push some things</li>
-<li>check we/i got messages for;
-<ul>
-<li>new repo</li>
-<li>push</li>
-</ul>
-</li>
-</ul>
-<h4 id="test-parsing">test parsing</h4>
-<ul>
-<li>make/write unit tests to analyze whatever sr.ht is giving us for the params</li>
-</ul>
-<h4 id="wire-it-up">wire it up</h4>
-<ul>
-<li>when receive event</li>
-<li>check who sent it</li>
-<li>translate who/wat it is</li>
-<li>invoke the cron job (manually)</li>
-</ul>
-<h2 id="spood-import">spood import</h2>
-<p>import git changes into current branch as a tool</p>
-<ul>
-<li>hg-git import from a git repo, then peel off any git revs
-<ul>
-<li>that don&rsquo;t have a hg-branch note</li>
-<li>and don&rsquo;t only descend from the current branch</li>
-</ul>
-</li>
-<li>rename any only-gits</li>
-<li>add a nonsense hg commit at the end, if we can, to solidify the branch name</li>
-</ul>
-<h2 id="pepp">pepp</h2>
-<p>get the standalone to compile/build the headers</p>
-<p>do something based on the code above (i guess?)</p>
-<p>don&rsquo;t worry about offside rules</p>
-<pre><code>let '[' a ']' = 'std::list&lt;' a '&gt;'
-
-trait damphe&lt;type T&gt;(self: &amp;T) {
-  def save&lt;type V&gt;($pal::guid, object: &amp;V): !yaml::doc {
-    val todo: [ fun&lt;void&gt; ]
-    val document: !yaml::doc = (!yaml::doc)::pass(new yaml::doc())
-
-    inhume(guid, document, todo, object)
-
-    while !todo.empty() {
-      todo.pull()()
-    }
-
-    return document
-  }
-
-  def load&lt;type V&gt;($yaml::doc, $guid, &amp;object): !yaml::doc {
-    ???
-  }
-
-  def T::guidof($yaml::doc, $guid, type_t, type_t, *void): !?(guid|(guid, guid))
-  def T::lookup($yaml::doc, $guid, type_t, type_t, (guid|(guid, guid))): !?*void
-
-  private def inhume&lt;type V&gt;($pal::guid, todo: &amp;[fun&lt;void&gt;], &amp;!yaml::doc, object: &amp;V): void {
-    struct {
-      val node = yaml::node::new_obj()
-
-      pb::bind&lt;V&gt;(this)
-
-      def pb_method&lt;R, A...&gt;() ...
-
-      def pb_field&lt;F&gt;(const char*, get: (&amp;V): !&amp;F, set: (&amp;V, F): !void)
-          &amp;val = get(object)
-          if F::is_atomic || yaml
-              node.put(name, val)
-          else:
-              guid = guidof(val)
-              node.put(name, guid)
-              todo += [val, guid]
-              {
-                  if guid in doc
-                      return - we're already done
-
-                  inhume(guid, todo, doc, val)
-
-              }
-          
-      }
-  }
-}
-</code></pre><h2 id="nival">nival</h2>
+<h2 id="nival">nival</h2>
 <ul>
 <li>
 <p>csv files &hellip;</p>
@@ -365,12 +167,210 @@ trait damphe&lt;type T&gt;(self: &amp;T) {
 <li>
 <p>improve the solver</p>
 </li>
+<li>
+<p>replace <a href="https://codeberg.org/paintgoblin/pal/src/branch/default/fips-files/lib/src">permute in makopy</a></p>
+</li>
 </ul>
-<h2 id="pal--etry--type_t--stream-separate">pal / etry / type_t / stream separate</h2>
+<h2 id="blog">blog</h2>
 <ul>
-<li>? see if <code>pal::etry</code> can be spun-out to a leaf project independent of pal</li>
-<li>do it for type_t and stream too</li>
-<li>push through to make downstream projects less &ldquo;depend on everything&rdquo;</li>
+<li>finish slide-cast about fips</li>
+<li>write pycode post or slide-cast</li>
+<li>nival post or something</li>
+<li>makopp post/blog including &ldquo;how to embed binary in C++ with these templates&rdquo;
+<ul>
+<li>&hellip; but also check on imports/usage</li>
+<li>&hellip; and fixit so a failure in mako kills the vc-build</li>
+</ul>
+</li>
+</ul>
+<h2 id="fips-libs-pyproject">fips-libs pyproject</h2>
+<p>push through all fips libs and update;</p>
+<ul>
+<li>
+<p><code>fips-files/lib/pyproject.toml</code> with the real name</p>
+</li>
+<li>
+<p><code>fips-files/lib/src/__init__.py</code> to add all deps to sys.path</p>
+</li>
+<li>
+<p><code>fips-files/lib/tests/__init__.py</code> to add all deps tests to sys.path</p>
+</li>
+<li>
+<p>python/uv/uv-build version to whatever is in fips (i guess?)</p>
+</li>
+<li>
+<p>call verb &ldquo;pyfips&rdquo;</p>
+</li>
+<li>
+<p>if run blank;</p>
+<ul>
+<li>panics at wanting to make changes</li>
+<li>checks all dep projects up the tree</li>
+</ul>
+</li>
+<li>
+<p>if run with &ldquo;overwrite&rdquo; - it overwrites own project</p>
+</li>
+</ul>
+<h2 id="housekeeping">housekeeping</h2>
+<ul>
+<li>switch existing soak-tests to makopp</li>
+<li>cleanup leftovers from merge pal + uvpal</li>
+</ul>
+<h3 id="pivpn">pivpn</h3>
+<ul>
+<li>for phone and laptop</li>
+</ul>
+<h3 id="more-hosts">more hosts</h3>
+<p>get/add/assign more build hosts as forgejo runners</p>
+<p>ideally; add a barenaked Windows host too</p>
+<ul>
+<li>sam1</li>
+<li>surfacepro3 as naked windows</li>
+<li>arm raspi5 host</li>
+<li>naked osx somehow</li>
+</ul>
+<blockquote>
+<p>hoping for end of Nov</p>
+</blockquote>
+<h2 id="clang-container">clang container</h2>
+<p>i started some of this and got error s i forget about; so do fixem</p>
+<h2 id="pb--pbentt">pb / pbentt</h2>
+<blockquote>
+<p>want to start mid-December</p>
+</blockquote>
+<ul>
+<li>make pb/pbd/damph3 work for entt stuff (somehow)</li>
+<li>this&rsquo;ll mean &hellip; reconciling the unstable address of components and other headaches</li>
+<li>&hellip; then dear will work - right?</li>
+</ul>
+<p>ad-hoc entt::entity thing; treat entity as any other pointer?</p>
+<p>save/load <code>component&lt;T&gt;</code> refs or something &hellip; or &hellip;</p>
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4"><code class="language-c++" data-lang="c++"><span style="color:#66d9ef">namespace</span> pbentt
+{
+  <span style="color:#66d9ef">struct</span> <span style="color:#a6e22e">gallery</span>
+  {
+    entt<span style="color:#f92672">::</span>registry<span style="color:#f92672">&amp;</span> _reg;
+
+    <span style="color:#66d9ef">template</span><span style="color:#f92672">&lt;</span><span style="color:#66d9ef">class</span> <span style="color:#a6e22e">C</span><span style="color:#f92672">&gt;</span>
+    gallery<span style="color:#f92672">&amp;</span> expose();
+  };
+
+  <span style="color:#66d9ef">template</span><span style="color:#f92672">&lt;</span><span style="color:#66d9ef">class</span> <span style="color:#a6e22e">C</span><span style="color:#f92672">&gt;</span>
+  <span style="color:#66d9ef">struct</span> <span style="color:#a6e22e">c_ptr</span>
+  {
+    entt<span style="color:#f92672">::</span>registry<span style="color:#f92672">&amp;</span> _reg;
+    entt<span style="color:#f92672">::</span>entity _entity;
+
+    C<span style="color:#f92672">*</span> <span style="color:#66d9ef">operator</span> <span style="color:#f92672">-&gt;</span> ();
+    <span style="color:#66d9ef">const</span> C<span style="color:#f92672">*</span> <span style="color:#66d9ef">operator</span> <span style="color:#f92672">-&gt;</span> ()<span style="color:#66d9ef">const</span>;
+    <span style="color:#66d9ef">operator</span> <span style="color:#a6e22e">bool</span> () <span style="color:#66d9ef">const</span>;
+
+    <span style="color:#66d9ef">void</span> <span style="color:#a6e22e">attach</span>();
+    <span style="color:#66d9ef">void</span> <span style="color:#a6e22e">ensure</span>();
+    <span style="color:#66d9ef">void</span> <span style="color:#a6e22e">detach</span>();
+  };
+}
+</code></pre></div><h2 id="pb--pbdear">pb / pbdear</h2>
+<blockquote>
+<p>want to start mid-December</p>
+</blockquote>
+<p>pbentt added new data types to the API</p>
+<p>pbdear needs to consume all data types in the API</p>
+<ul>
+<li>redork a pb inspector and stuff</li>
+<li>fixup the sd demo app thing so it works with pb
+<ul>
+<li>&hellip; or do a new workspace &hellip;</li>
+</ul>
+</li>
+<li>get the widgets all happy again and saving and loading</li>
+</ul>
+<h2 id="retro-goblin">retro-goblin</h2>
+<p>assess the slop i have and consider how to progress</p>
+<blockquote>
+<p>hoping for end of Nov</p>
+</blockquote>
+<h2 id="spood-webhooks">spood webhooks</h2>
+<blockquote>
+<p>delayed because i can do a post-push hook locally instead of a real webhook</p>
+</blockquote>
+<p>do webhooks from sr.ht</p>
+<ul>
+<li>have a semi-minimal project to setup the tunnel</li>
+<li>now need to &hellip; install the webhook?
+<ul>
+<li>needs more work; check the slops</li>
+<li>&hellip; then learn enough GraphQL</li>
+</ul>
+</li>
+<li>last step will be sub-processing this or bringing it into Spood and using Spood&rsquo;s setup</li>
+</ul>
+<h3 id="test-of-web">test of web</h3>
+<ul>
+<li>make the flask app log requests</li>
+<li>connect to sr.ht</li>
+<li>fire some nonsense from a nonsense repo</li>
+<li>check we/i got messages for;
+<ul>
+<li>new repo</li>
+<li>push</li>
+</ul>
+</li>
+</ul>
+<h3 id="test-parsing">test parsing</h3>
+<ul>
+<li>make/write unit tests to analyze whatever sr.ht is giving us for the params</li>
+</ul>
+<h3 id="wire-it-up">wire it up</h3>
+<ul>
+<li>when receive event</li>
+<li>check who sent it</li>
+<li>translate who/wat it is</li>
+<li>invoke the cron job (manually)</li>
+<li>&hellip; also; when invoking just-one-guy don&rsquo;t do the rest of the warm list, and, move that whole thing to cold</li>
+</ul>
+<h2 id="hunter--transcrypt-to-duktape">hunter / transcrypt to duktape</h2>
+<ul>
+<li>should be viable - have a project/repo/folder poking around in pduk</li>
+<li>should probably be a verb? maybe?</li>
+<li>maybe somehow embed js code into cpp with makopp
+<ul>
+<li>&hellip; and include the run timestamp in mako to always look fresh
+<ul>
+<li>&hellip; or give makopp the power to mark other files as relevant
+<ul>
+<li>&hellip; like using that load_yaml would do</li>
+</ul>
+</li>
+</ul>
+</li>
+</ul>
+</li>
+</ul>
+<p>want/need</p>
+<ul>
+<li>reliable way to invoke the command on a folder of .py and get another folder of .js</li>
+<li>pack js into a yaml (or something) maybe, with ignore lists</li>
+<li>pb work to make the JS objects ScSeIn compat</li>
+<li>way to invoke the uvx/npx tooling from C++
+<ul>
+<li>subprocess.h</li>
+</ul>
+</li>
+</ul>
+<h2 id="spood-import">spood import</h2>
+<p>import git changes into current branch as a tool</p>
+<ul>
+<li>hg-git import from a git repo, then peel off any git revs
+<ul>
+<li>that don&rsquo;t have a hg-branch note</li>
+<li>and don&rsquo;t only descend from the current branch</li>
+</ul>
+</li>
+<li>rename any only-gits</li>
+<li>add a nonsense hg commit at the end, if we can, to solidify the branch name</li>
+<li>find/delete &ldquo;included&rdquo; git branches</li>
 </ul>
 <h2 id="pycode">pycode</h2>
 <ul>
@@ -381,22 +381,6 @@ trait damphe&lt;type T&gt;(self: &amp;T) {
 <ul>
 <li>&hellip; can vscode extensions share code?</li>
 <li>&hellip; so &hellip; so pycode could buildup my big bad extension lib?</li>
-</ul>
-</li>
-</ul>
-<h2 id="spood">spood</h2>
-<ul>
-<li>locking - per-repo locking
-<ul>
-<li>use uvpal/pal</li>
-</ul>
-</li>
-<li>find/delete &ldquo;included&rdquo; git branches</li>
-<li>can we just do shugits?
-<ul>
-<li>? work as sshd-proxy based on keys in both?</li>
-<li>? self-host the hg repos</li>
-<li>? proxy ssh access to git</li>
 </ul>
 </li>
 </ul>
@@ -416,22 +400,13 @@ trait damphe&lt;type T&gt;(self: &amp;T) {
 <h2 id="sd-plg--rg">sd plg / rg</h2>
 <ul>
 <li>try the decorator/problem approach</li>
+<li>just map some basic structures; leave holes in place</li>
+<li>assume/enforce SSA in python code</li>
 </ul>
 <h2 id="sd-models">sd models</h2>
 <ul>
 <li>load models somehow?</li>
 <li>bake-in assimp imported assets?</li>
-</ul>
-<h2 id="transcrypt-to-duktape">transcrypt to duktape</h2>
-<p>should be viable</p>
-<p>do a feasability test first</p>
-<p>build a uvx tool</p>
-<ul>
-<li>build .py files into js</li>
-<li>downgrade/rewrite to be common-js / es5.1</li>
-<li>create/update a <code>.yaml</code> doc with/of them</li>
-<li>make a pbd loader</li>
-<li>create/do a <code>.yab</code> thing?</li>
 </ul>
 <h2 id="palyml-yab">palyml yab</h2>
 <ul>
@@ -488,6 +463,65 @@ trait damphe&lt;type T&gt;(self: &amp;T) {
 <li>implement as dumb shallow approach (first)</li>
 <li>&hellip; might be just &ldquo;how i do it&rdquo; with/for the/a scene</li>
 <li>post for feedback</li>
+</ul>
+<h2 id="pal-monadic">pal monadic</h2>
+<ul>
+<li>update/adapt the if/else macros rather than the method chaning with lambdas</li>
+<li>see if i can rewrite <code>template&lt;M, E&gt; struct _monadic: M&lt;E&gt;</code> to a mixin trait</li>
+</ul>
+<h2 id="pb--handle">pb / handle</h2>
+<p>do something so that we don&rsquo;t need to copy everything and can access fields by ref</p>
+<h2 id="palyml--re-leaf">palyml / re-leaf</h2>
+<p>use makopp to create palyml leaf types from a yaml list instead of by hand and template</p>
+<h2 id="pb--etry">pb / etry</h2>
+<p>return etry values from all the pb calls &hellip; or invoke them with the trait</p>
+<h2 id="ufips--rootlist">ufips / rootlist</h2>
+<ul>
+<li>
+<p>takeover the root CMakeLists.txt</p>
+</li>
+<li>
+<p>for each (project suitable) subdir;</p>
+<ul>
+<li>if there&rsquo;s a CMakeLists.txt; add that and do nothing more</li>
+<li>perform a srclist query for src/app/test/cmd</li>
+<li>check fips.yaml for a modules section
+<ul>
+<li>warn if missing
+<ul>
+<li>&hellip; or add it? idk; comments may be lost</li>
+</ul>
+</li>
+<li>determine framework/libraries to add from fips.yaml and the matchers</li>
+<li>include the debugger dir thing</li>
+</ul>
+</li>
+</ul>
+</li>
+<li>
+<p>change root fips to default running fips apps, with a matching module entry, in the expected dir</p>
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4"><code class="language-yml" data-lang="yml"><span style="color:#f92672">imports</span>:
+  <span style="color:#f92672">deck</span>:
+    <span style="color:#f92672">git</span>: <span style="color:#ae81ff">https://codeberg.org/paintgoblin/fips-deck.git</span>
+<span style="color:#f92672">modules</span>:
+  <span style="color:#f92672">module</span>:
+    <span style="color:#f92672">lib</span>:
+      - <span style="color:#ae81ff">lib1</span>
+      - <span style="color:#ae81ff">lib2</span>
+    <span style="color:#f92672">kit:config-prefix-or-suffix</span>:
+      - ???
+    <span style="color:#f92672">lib/regex-for-config-pattern</span>:
+      - <span style="color:#ae81ff">lib3</span>
+</code></pre></div></li>
+<li>
+<p>burn out srclike - this is TheWay</p>
+</li>
+</ul>
+<h2 id="ufips--out-with-the-old">ufips / out with the old</h2>
+<ul>
+<li>remove vscode/generator/registry from ufips</li>
+<li>upstream some/any of my fips-files/cmake.include</li>
+<li>drop exports?</li>
 </ul>
 </div>
 				
