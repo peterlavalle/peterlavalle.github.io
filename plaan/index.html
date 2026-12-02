@@ -9,7 +9,7 @@
 	<script>(function(d,e){d[e]=d[e].replace("no-js","js");})(document.documentElement,"className");</script>
 	<meta name="description" content="">
 		<meta property="og:title" content=".plaan" />
-<meta property="og:description" content="prhg / check the slop pb_damphe / dampbe - pb based encoder  working needed   pchg / pre-commit hooks for hg nival blog fips-libs pyproject housekeeping  pivpn more hosts clang container   pb / pbentt pb / pbdear retro-goblin pulsar test-tree pulsar git-history-tree pulsar cli-diff spood webhooks  test of web test parsing wire it up   hunter / transcrypt to duktape spood import pycode sd - i mean it this time sd 3d graph sd plg / rg sd models palyml yab spy / small python sd pure sd recook eel pit pal monadic pb / handle palyml / re-leaf pb / etry ufips / rootlist ufips / out with the old   ." />
+<meta property="og:description" content="prhg / check the slop pb_damphe / dampbe - pb based encoder pchg / pre-commit hooks for hg nival blog fips-libs pyproject housekeeping  pivpn more hosts clang container   pb / pbentt pb / pbdear retro-goblin panwrite pulsar test-tree pulsar git-history-tree pulsar cli-diff spood webhooks  test of web test parsing wire it up   hunter / transcrypt to duktape  want/need   spood import pycode sd - i mean it this time sd 3d graph sd plg / rg sd models palyml yab sd pure sd recook eel pit pb / handle palyml / re-leaf ufips / rootlist ufips / out with the old   ." />
 <meta property="og:type" content="article" />
 <meta property="og:url" content="https://peterlavalle.github.io/plaan/" /><meta property="article:section" content="" />
 <meta property="article:published_time" content="2026-12-02T00:00:00+00:00" />
@@ -104,12 +104,7 @@ if (!doNotTrack) {
 	<nav id="TableOfContents">
   <ul>
     <li><a href="#prhg--check-the-slop">prhg / check the slop</a></li>
-    <li><a href="#pb_damphe--dampbe---pb-based-encoder">pb_damphe / dampbe - pb based encoder</a>
-      <ul>
-        <li><a href="#working">working</a></li>
-        <li><a href="#needed">needed</a></li>
-      </ul>
-    </li>
+    <li><a href="#pb_damphe--dampbe---pb-based-encoder">pb_damphe / dampbe - pb based encoder</a></li>
     <li><a href="#pchg--pre-commit-hooks-for-hg">pchg / pre-commit hooks for hg</a></li>
     <li><a href="#nival">nival</a></li>
     <li><a href="#blog">blog</a></li>
@@ -124,6 +119,7 @@ if (!doNotTrack) {
     <li><a href="#pb--pbentt">pb / pbentt</a></li>
     <li><a href="#pb--pbdear">pb / pbdear</a></li>
     <li><a href="#retro-goblin">retro-goblin</a></li>
+    <li><a href="#panwrite">panwrite</a></li>
     <li><a href="#pulsar-test-tree">pulsar test-tree</a></li>
     <li><a href="#pulsar-git-history-tree">pulsar git-history-tree</a></li>
     <li><a href="#pulsar-cli-diff">pulsar cli-diff</a></li>
@@ -134,7 +130,11 @@ if (!doNotTrack) {
         <li><a href="#wire-it-up">wire it up</a></li>
       </ul>
     </li>
-    <li><a href="#hunter--transcrypt-to-duktape">hunter / transcrypt to duktape</a></li>
+    <li><a href="#hunter--transcrypt-to-duktape">hunter / transcrypt to duktape</a>
+      <ul>
+        <li><a href="#wantneed">want/need</a></li>
+      </ul>
+    </li>
     <li><a href="#spood-import">spood import</a></li>
     <li><a href="#pycode">pycode</a></li>
     <li><a href="#sd---i-mean-it-this-time">sd - i mean it this time</a></li>
@@ -142,14 +142,11 @@ if (!doNotTrack) {
     <li><a href="#sd-plg--rg">sd plg / rg</a></li>
     <li><a href="#sd-models">sd models</a></li>
     <li><a href="#palyml-yab">palyml yab</a></li>
-    <li><a href="#spy--small-python">spy / small python</a></li>
     <li><a href="#sd-pure">sd pure</a></li>
     <li><a href="#sd-recook">sd recook</a></li>
     <li><a href="#eel-pit">eel pit</a></li>
-    <li><a href="#pal-monadic">pal monadic</a></li>
     <li><a href="#pb--handle">pb / handle</a></li>
     <li><a href="#palyml--re-leaf">palyml / re-leaf</a></li>
-    <li><a href="#pb--etry">pb / etry</a></li>
     <li><a href="#ufips--rootlist">ufips / rootlist</a></li>
     <li><a href="#ufips--out-with-the-old">ufips / out with the old</a></li>
   </ul>
@@ -169,19 +166,12 @@ if (!doNotTrack) {
 <blockquote>
 <p>hoping for mid-December</p>
 </blockquote>
-<h3 id="working">working</h3>
 <ul>
-<li>basic tests work</li>
-<li>nested objects &hellip; are fine &hellip; just not great</li>
-<li>empty containers work</li>
-<li>saving pointers works</li>
-</ul>
-<h3 id="needed">needed</h3>
-<ul>
-<li>loading pointers SUCKS and i think that i need some new shenanigans</li>
-<li>pass shared_ptr / vector test</li>
-<li>implement list tests</li>
-<li>emplace/allocate inhume&lt;&gt;exhume&lt;&gt; ad-hoc traits</li>
+<li>basics worked before big rewrite</li>
+<li>everything that&rsquo;s been replaces slides in and works better</li>
+<li>follow through with rest of shared ptr tests</li>
+<li>perfrome vector, map, set and list tests too</li>
+<li>check/ensure shovel can ad-hoc allocation of objects</li>
 </ul>
 <h2 id="pchg--pre-commit-hooks-for-hg">pchg / pre-commit hooks for hg</h2>
 <ul>
@@ -337,6 +327,14 @@ if (!doNotTrack) {
 <blockquote>
 <p>hoping for end of Nov</p>
 </blockquote>
+<h2 id="panwrite">panwrite</h2>
+<p>webserver with vscode or pulsar widget to edit folder</p>
+<p>points at a user&rsquo;s forgejo/codeberg with per-user or per-repo keys</p>
+<p>single root .tex file</p>
+<p>any number of .md files, png files, or whatever</p>
+<p>on build; contents are turned to .pdf with pandoc</p>
+<p>on commit/post/publish; same but also we attach the pdf</p>
+<p>commits to git and (other thatn working data) don&rsquo;t store nothing locallt</p>
 <h2 id="pulsar-test-tree">pulsar test-tree</h2>
 <p>do/make/build a plugin for pytest or p_test/gtest</p>
 <ul>
@@ -419,6 +417,14 @@ if (!doNotTrack) {
 </ul>
 <h2 id="hunter--transcrypt-to-duktape">hunter / transcrypt to duktape</h2>
 <ul>
+<li>turn .py files into .js then typescript into .es5</li>
+<li>now run .py on duktape!</li>
+<li>jsut need
+<ul>
+<li>aot compiling (into .c/.h) for {app}/src</li>
+<li>runtime recompiler? something that invokes the CLI</li>
+</ul>
+</li>
 <li>should be viable - have a project/repo/folder poking around in pduk</li>
 <li>should probably be a verb? maybe?</li>
 <li>maybe somehow embed js code into cpp with makopp
@@ -434,8 +440,10 @@ if (!doNotTrack) {
 </li>
 </ul>
 </li>
+<li>try 3.10 to 3.9 as defautl; <a href="https://github.com/h-mole/pyvercompat/tree/main">https://github.com/h-mole/pyvercompat/tree/main</a></li>
+<li></li>
 </ul>
-<p>want/need</p>
+<h3 id="wantneed">want/need</h3>
 <ul>
 <li>reliable way to invoke the command on a folder of .py and get another folder of .js</li>
 <li>pack js into a yaml (or something) maybe, with ignore lists</li>
@@ -496,6 +504,7 @@ if (!doNotTrack) {
 <li>bake-in assimp imported assets?</li>
 </ul>
 <h2 id="palyml-yab">palyml yab</h2>
+<p>keep thinking this&rsquo;ll be more fun with</p>
 <ul>
 <li>binary format
 <ul>
@@ -528,11 +537,6 @@ if (!doNotTrack) {
 </ul>
 </li>
 </ul>
-<h2 id="spy--small-python">spy / small python</h2>
-<ul>
-<li><a href="https://github.com/soasme/small-python/">https://github.com/soasme/small-python/</a></li>
-<li>try this out with pb (just a little)</li>
-</ul>
 <h2 id="sd-pure">sd pure</h2>
 <ul>
 <li>run purescript from within sd scripts</li>
@@ -551,17 +555,10 @@ if (!doNotTrack) {
 <li>&hellip; might be just &ldquo;how i do it&rdquo; with/for the/a scene</li>
 <li>post for feedback</li>
 </ul>
-<h2 id="pal-monadic">pal monadic</h2>
-<ul>
-<li>update/adapt the if/else macros rather than the method chaning with lambdas</li>
-<li>see if i can rewrite <code>template&lt;M, E&gt; struct _monadic: M&lt;E&gt;</code> to a mixin trait</li>
-</ul>
 <h2 id="pb--handle">pb / handle</h2>
 <p>do something so that we don&rsquo;t need to copy everything and can access fields by ref</p>
 <h2 id="palyml--re-leaf">palyml / re-leaf</h2>
 <p>use makopp to create palyml leaf types from a yaml list instead of by hand and template</p>
-<h2 id="pb--etry">pb / etry</h2>
-<p>return etry values from all the pb calls &hellip; or invoke them with the trait</p>
 <h2 id="ufips--rootlist">ufips / rootlist</h2>
 <ul>
 <li>
