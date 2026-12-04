@@ -9,7 +9,7 @@
 	<script>(function(d,e){d[e]=d[e].replace("no-js","js");})(document.documentElement,"className");</script>
 	<meta name="description" content="">
 		<meta property="og:title" content=".plaan" />
-<meta property="og:description" content="pbsd pb / pbentt prhg / check the slop pchg / pre-commit hooks for hg nival blog fips-libs pyproject housekeeping  pivpn more hosts clang container   pb / pbdear retro-goblin panwrite pulsar test-tree pulsar git-history-tree pulsar cli-diff spood webhooks  test of web test parsing wire it up   hunter / transcrypt to duktape  want/need   spood import pycode sd - i mean it this time sd 3d graph sd plg / rg sd models palyml yab sd pure sd recook eel pit pb / handle palyml / re-leaf ufips / rootlist ufips / out with the old   ." />
+<meta property="og:description" content="pbsd beep-box side quest pb / pbentt hgnest prhg / check the slop pchg / pre-commit hooks for hg nival blog fips-libs pyproject housekeeping  pivpn more hosts clang container   pb / pbdear retro-goblin panwrite pulsar test-tree pulsar git-history-tree pulsar cli-diff spood webhooks  test of web test parsing wire it up   hunter / transcrypt to duktape  want/need   spood import pycode sd - i mean it this time sd 3d graph sd plg / rg sd models palyml yab sd pure sd recook eel pit pb / handle palyml / re-leaf ufips / rootlist ufips / out with the old   ." />
 <meta property="og:type" content="article" />
 <meta property="og:url" content="https://peterlavalle.github.io/plaan/" /><meta property="article:section" content="" />
 <meta property="article:published_time" content="2026-12-04T00:00:00+00:00" />
@@ -104,7 +104,9 @@ if (!doNotTrack) {
 	<nav id="TableOfContents">
   <ul>
     <li><a href="#pbsd">pbsd</a></li>
+    <li><a href="#beep-box-side-quest">beep-box side quest</a></li>
     <li><a href="#pb--pbentt">pb / pbentt</a></li>
+    <li><a href="#hgnest">hgnest</a></li>
     <li><a href="#prhg--check-the-slop">prhg / check the slop</a></li>
     <li><a href="#pchg--pre-commit-hooks-for-hg">pchg / pre-commit hooks for hg</a></li>
     <li><a href="#nival">nival</a></li>
@@ -162,9 +164,18 @@ if (!doNotTrack) {
 </ul>
 <h2 id="pbsd">pbsd</h2>
 <p>&hellip; ugghhh &hellip;</p>
-<p>get a basic app going (again)</p>
-<p>idk what&rsquo;s wrong</p>
-<p>palpd will be the one external repo</p>
+<ul>
+<li>whhyyy can&rsquo;t it build windowed apps?</li>
+<li>also - can i do just-one file for main?</li>
+<li>palpd as the one external repo</li>
+</ul>
+<h2 id="beep-box-side-quest">beep-box side quest</h2>
+<p>get beep-box .mid files working in a sokol-app using tinysoundfont</p>
+<ul>
+<li>the beepbox ; <a href="https://www.beepbox.co/">https://www.beepbox.co/</a></li>
+<li>the library ; <a href="https://github.com/schellingb/TinySoundFont">https://github.com/schellingb/TinySoundFont</a></li>
+<li>the example ; <a href="https://floooh.github.io/sokol-html5/player.html?name=saudio">https://floooh.github.io/sokol-html5/player.html?name=saudio</a></li>
+</ul>
 <h2 id="pb--pbentt">pb / pbentt</h2>
 <blockquote>
 <p>want to start mid-December</p>
@@ -201,7 +212,37 @@ if (!doNotTrack) {
     <span style="color:#66d9ef">void</span> <span style="color:#a6e22e">detach</span>();
   };
 }
-</code></pre></div><h2 id="prhg--check-the-slop">prhg / check the slop</h2>
+</code></pre></div><h2 id="hgnest">hgnest</h2>
+<ul>
+<li>have folder
+<ul>
+<li>hgnest/
+<ul>
+<li>keys/
+<ul>
+<li>username.pub</li>
+<li>username</li>
+</ul>
+</li>
+<li>repos/
+<ul>
+<li>username/repo/.hg</li>
+</ul>
+</li>
+<li>hgnest.hgrc ; the hgrc all use?</li>
+</ul>
+</li>
+</ul>
+</li>
+<li>hooks
+<ul>
+<li>reject all bookmarks on push</li>
+<li>after push; bookmark all heads and push to git</li>
+</ul>
+</li>
+</ul>
+<p>so &hellip; is this a new sshd server project?</p>
+<h2 id="prhg--check-the-slop">prhg / check the slop</h2>
 <ul>
 <li>check the slop to see it it works</li>
 <li>add in clang-format, ruff, etc</li>
