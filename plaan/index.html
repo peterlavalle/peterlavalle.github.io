@@ -9,7 +9,7 @@
 	<script>(function(d,e){d[e]=d[e].replace("no-js","js");})(document.documentElement,"className");</script>
 	<meta name="description" content="">
 		<meta property="og:title" content=".plaan" />
-<meta property="og:description" content="beep-box side quest pb / pbentt hgnest hook-commit  prhg / check the slop pchg / pre-commit hooks for hg   nival blog fips-libs pyproject housekeeping  pivpn more hosts clang container   pb / pbdear retro-goblin panwrite pulsar test-tree pulsar git-history-tree pulsar cli-diff spood webhooks  test of web test parsing wire it up   hunter / transcrypt to duktape  want/need   spood import pycode sd - i mean it this time sd 3d graph sd plg / rg sd models palyml yab sd pure sd recook eel pit pb / handle palyml / re-leaf ufips / rootlist ufips / out with the old   ." />
+<meta property="og:description" content="(sunday panic) extract makopp (sunday panic) ci in blog scrape (sunday panic) verb name in verb-api (sunday panic) fips verb yaml pb / pbentt housekeeping pb / pbdear pb_edit / command queue beep-box side quest hgnest hook-commit  prhg / check the slop pchg / pre-commit hooks for hg   nival blog fips-libs pyproject  pivpn more hosts clang container   retro-goblin panwrite hunter / transcrypt to duktape  want/need   sd - i mean it this time sd 3d graph sd models sd recook eel pit spood webhooks  test of web test parsing wire it up   spood import pycode palyml yab sd plg / rg sd pure pb / handle palyml / re-leaf ufips / rootlist ufips / out with the old pulsar git-history-tree pulsar cli-diff pulsar test-tree   ." />
 <meta property="og:type" content="article" />
 <meta property="og:url" content="https://peterlavalle.github.io/plaan/" /><meta property="article:section" content="" />
 <meta property="article:published_time" content="2026-12-06T00:00:00+00:00" />
@@ -103,8 +103,15 @@ if (!doNotTrack) {
 				<div class="entry__content"><aside style="float: right;">
 	<nav id="TableOfContents">
   <ul>
-    <li><a href="#beep-box-side-quest">beep-box side quest</a></li>
+    <li><a href="#sunday-panic-extract-makopp">(sunday panic) extract makopp</a></li>
+    <li><a href="#sunday-panic-ci-in-blog-scrape">(sunday panic) ci in blog scrape</a></li>
+    <li><a href="#sunday-panic-verb-name-in-verb-api">(sunday panic) verb name in verb-api</a></li>
+    <li><a href="#sunday-panic-fips-verb-yaml">(sunday panic) fips verb yaml</a></li>
     <li><a href="#pb--pbentt">pb / pbentt</a></li>
+    <li><a href="#housekeeping">housekeeping</a></li>
+    <li><a href="#pb--pbdear">pb / pbdear</a></li>
+    <li><a href="#pb_edit--command-queue">pb_edit / command queue</a></li>
+    <li><a href="#beep-box-side-quest">beep-box side quest</a></li>
     <li><a href="#hgnest">hgnest</a></li>
     <li><a href="#hook-commit">hook-commit</a>
       <ul>
@@ -114,20 +121,25 @@ if (!doNotTrack) {
     </li>
     <li><a href="#nival">nival</a></li>
     <li><a href="#blog">blog</a></li>
-    <li><a href="#fips-libs-pyproject">fips-libs pyproject</a></li>
-    <li><a href="#housekeeping">housekeeping</a>
+    <li><a href="#fips-libs-pyproject">fips-libs pyproject</a>
       <ul>
         <li><a href="#pivpn">pivpn</a></li>
         <li><a href="#more-hosts">more hosts</a></li>
         <li><a href="#clang-container">clang container</a></li>
       </ul>
     </li>
-    <li><a href="#pb--pbdear">pb / pbdear</a></li>
     <li><a href="#retro-goblin">retro-goblin</a></li>
     <li><a href="#panwrite">panwrite</a></li>
-    <li><a href="#pulsar-test-tree">pulsar test-tree</a></li>
-    <li><a href="#pulsar-git-history-tree">pulsar git-history-tree</a></li>
-    <li><a href="#pulsar-cli-diff">pulsar cli-diff</a></li>
+    <li><a href="#hunter--transcrypt-to-duktape">hunter / transcrypt to duktape</a>
+      <ul>
+        <li><a href="#wantneed">want/need</a></li>
+      </ul>
+    </li>
+    <li><a href="#sd---i-mean-it-this-time">sd - i mean it this time</a></li>
+    <li><a href="#sd-3d-graph">sd 3d graph</a></li>
+    <li><a href="#sd-models">sd models</a></li>
+    <li><a href="#sd-recook">sd recook</a></li>
+    <li><a href="#eel-pit">eel pit</a></li>
     <li><a href="#spood-webhooks">spood webhooks</a>
       <ul>
         <li><a href="#test-of-web">test of web</a></li>
@@ -135,25 +147,18 @@ if (!doNotTrack) {
         <li><a href="#wire-it-up">wire it up</a></li>
       </ul>
     </li>
-    <li><a href="#hunter--transcrypt-to-duktape">hunter / transcrypt to duktape</a>
-      <ul>
-        <li><a href="#wantneed">want/need</a></li>
-      </ul>
-    </li>
     <li><a href="#spood-import">spood import</a></li>
     <li><a href="#pycode">pycode</a></li>
-    <li><a href="#sd---i-mean-it-this-time">sd - i mean it this time</a></li>
-    <li><a href="#sd-3d-graph">sd 3d graph</a></li>
-    <li><a href="#sd-plg--rg">sd plg / rg</a></li>
-    <li><a href="#sd-models">sd models</a></li>
     <li><a href="#palyml-yab">palyml yab</a></li>
+    <li><a href="#sd-plg--rg">sd plg / rg</a></li>
     <li><a href="#sd-pure">sd pure</a></li>
-    <li><a href="#sd-recook">sd recook</a></li>
-    <li><a href="#eel-pit">eel pit</a></li>
     <li><a href="#pb--handle">pb / handle</a></li>
     <li><a href="#palyml--re-leaf">palyml / re-leaf</a></li>
     <li><a href="#ufips--rootlist">ufips / rootlist</a></li>
     <li><a href="#ufips--out-with-the-old">ufips / out with the old</a></li>
+    <li><a href="#pulsar-git-history-tree">pulsar git-history-tree</a></li>
+    <li><a href="#pulsar-cli-diff">pulsar cli-diff</a></li>
+    <li><a href="#pulsar-test-tree">pulsar test-tree</a></li>
   </ul>
 </nav>
 </aside>
@@ -165,27 +170,105 @@ if (!doNotTrack) {
 <li>a lot of this relates to that, but, i&rsquo;ve been trying to avoid getting bogged down</li>
 <li>eel_pit and recook are the end-goals but i&rsquo;m not there yet</li>
 </ul>
-<h2 id="beep-box-side-quest">beep-box side quest</h2>
-<p>get beep-box .mid files working in a sokol-app using tinysoundfont</p>
+<h2 id="sunday-panic-extract-makopp">(sunday panic) extract makopp</h2>
+<p>extract makopp so i can use it in <code>.md</code></p>
 <ul>
-<li>the beepbox ; <a href="https://www.beepbox.co/">https://www.beepbox.co/</a></li>
-<li>the library ; <a href="https://github.com/schellingb/TinySoundFont">https://github.com/schellingb/TinySoundFont</a></li>
-<li>the example ; <a href="https://floooh.github.io/sokol-html5/player.html?name=saudio">https://floooh.github.io/sokol-html5/player.html?name=saudio</a></li>
+<li>get it standalone</li>
+<li>CI it with md/html/gohugo syntax/tags</li>
 </ul>
+<p>maybe also</p>
+<ul>
+<li>let/test makopp see/include fips-files/lib code</li>
+</ul>
+<h2 id="sunday-panic-ci-in-blog-scrape">(sunday panic) ci in blog scrape</h2>
+<p>Scrape CI status info a marksdonw</p>
+<h2 id="sunday-panic-verb-name-in-verb-api">(sunday panic) verb name in verb-api</h2>
+<ul>
+<li>fips change; put the verb name somewhere in the verb api obejct</li>
+</ul>
+<h2 id="sunday-panic-fips-verb-yaml">(sunday panic) fips verb yaml</h2>
+<p>Load/inherit fips.yaml/verb in the verb API</p>
 <h2 id="pb--pbentt">pb / pbentt</h2>
 <ul>
-<li><input disabled="" type="checkbox"> hierarchy view</li>
-<li><input disabled="" type="checkbox"> create ent popups</li>
+<li><input checked="" disabled="" type="checkbox"> hierarchy view</li>
+<li><input checked="" disabled="" type="checkbox"> create ent popups</li>
+<li><input disabled="" type="checkbox"> display entt tree
+<ul>
+<li><input disabled="" type="checkbox"> &hellip; so &hellip; do the whole drag/drop?</li>
+</ul>
+</li>
 <li><input disabled="" type="checkbox"> register component types</li>
 <li><input disabled="" type="checkbox"> add / remove components</li>
-<li><input disabled="" type="checkbox"> save/load componetns/properties</li>
+<li><input disabled="" type="checkbox"> save/load whole file and all reg&rsquo;ed compos</li>
 <li><input disabled="" type="checkbox"> check scripting
 <ul>
 <li><input disabled="" type="checkbox"> component scripted as pointer</li>
 </ul>
 </li>
 </ul>
-<p>&hellip; oh and use dear to inspec it all &hellip;</p>
+<h2 id="housekeeping">housekeeping</h2>
+<ul>
+<li>cleanup/auto-doc
+<ul>
+<li>pal.treeof</li>
+<li>scroll</li>
+<li>context_menu</li>
+<li>tree_node</li>
+</ul>
+</li>
+<li>see about bumping treeof into qfys (or above)
+<ul>
+<li>&hellip; and adding etry to it when there</li>
+</ul>
+</li>
+<li>switch existing soak-tests to makopp</li>
+<li>cleanup leftovers from merge pal + uvpal</li>
+</ul>
+<h2 id="pb--pbdear">pb / pbdear</h2>
+<blockquote>
+<p>want to start mid-December</p>
+</blockquote>
+<p>big-magic inspector (somehow)</p>
+<p>pbentt added new data types to the API</p>
+<p>pbdear needs to consume all data types in the API</p>
+<ul>
+<li>select things in hierarchy</li>
+<li>inspector widget</li>
+<li>redork a pb inspector and stuff</li>
+</ul>
+<h2 id="pb_edit--command-queue">pb_edit / command queue</h2>
+<p>create a command/push/undo queue</p>
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4"><code class="language-c++" data-lang="c++"><span style="color:#66d9ef">struct</span> <span style="color:#a6e22e">queue</span>
+{
+  <span style="color:#66d9ef">struct</span> <span style="color:#a6e22e">config</span>
+  {
+    <span style="color:#66d9ef">void</span> join<span style="color:#f92672">&lt;</span>L, R, O<span style="color:#f92672">&gt;</span>(fire: (label, L<span style="color:#f92672">&amp;</span>, label, R<span style="color:#f92672">&amp;</span>) <span style="color:#f92672">-&gt;</span> (label, O), undo: (O<span style="color:#f92672">&amp;</span>) <span style="color:#f92672">-&gt;</span> <span style="color:#66d9ef">void</span>);  
+  };
+  
+  <span style="color:#66d9ef">void</span> push<span style="color:#f92672">&lt;</span>O<span style="color:#f92672">&gt;</span>(label, fire: () <span style="color:#f92672">-&gt;</span> O, undo: (O<span style="color:#f92672">&amp;</span>) <span style="color:#f92672">-&gt;</span> <span style="color:#66d9ef">void</span>);
+  <span style="color:#66d9ef">void</span> push<span style="color:#f92672">&lt;</span>I <span style="color:#f92672">=</span> <span style="color:#66d9ef">void</span>, O<span style="color:#f92672">&gt;</span>(label, fire: (I<span style="color:#f92672">&amp;</span>) <span style="color:#f92672">-&gt;</span> O, undo: (O<span style="color:#f92672">&amp;</span>) <span style="color:#f92672">-&gt;</span> <span style="color:#66d9ef">void</span>);
+  
+
+  std<span style="color:#f92672">::</span>optional<span style="color:#f92672">&lt;</span><span style="color:#66d9ef">const</span> I<span style="color:#f92672">&amp;&gt;</span> last<span style="color:#f92672">&lt;</span>I<span style="color:#f92672">&gt;</span>() <span style="color:#66d9ef">const</span>;
+
+  <span style="color:#66d9ef">void</span> <span style="color:#a6e22e">saved</span>();
+  <span style="color:#66d9ef">bool</span> <span style="color:#a6e22e">dirty</span>() <span style="color:#66d9ef">const</span>;
+  
+  std<span style="color:#f92672">::</span>list<span style="color:#f92672">&lt;</span>std<span style="color:#f92672">::</span>string<span style="color:#f92672">&gt;</span> redo_available() <span style="color:#66d9ef">const</span>;
+  std<span style="color:#f92672">::</span>list<span style="color:#f92672">&lt;</span>std<span style="color:#f92672">::</span>string<span style="color:#f92672">&gt;</span> undo_available() <span style="color:#66d9ef">const</span>;
+
+  pal<span style="color:#f92672">::</span>etry<span style="color:#f92672">&lt;</span><span style="color:#66d9ef">void</span><span style="color:#f92672">&gt;</span> undo();
+  pal<span style="color:#f92672">::</span>etry<span style="color:#f92672">&lt;</span><span style="color:#66d9ef">void</span><span style="color:#f92672">&gt;</span> redo();
+}
+</code></pre></div><h2 id="beep-box-side-quest">beep-box side quest</h2>
+<p>get beep-box .mid files working in a sokol-app using tinysoundfont</p>
+<p>&hellip; in sdpb <a href="https://hg.sr.ht/~palavalle/sdpb">https://hg.sr.ht/~palavalle/sdpb</a></p>
+<p>&hellip; sd_beep?</p>
+<ul>
+<li>the beepbox ; <a href="https://www.beepbox.co/">https://www.beepbox.co/</a></li>
+<li>the library ; <a href="https://github.com/schellingb/TinySoundFont">https://github.com/schellingb/TinySoundFont</a></li>
+<li>the example ; <a href="https://floooh.github.io/sokol-html5/player.html?name=saudio">https://floooh.github.io/sokol-html5/player.html?name=saudio</a></li>
+</ul>
 <h2 id="hgnest">hgnest</h2>
 <ul>
 <li>have folder
@@ -330,11 +413,6 @@ if (!doNotTrack) {
 <p>if run with &ldquo;overwrite&rdquo; - it overwrites own project</p>
 </li>
 </ul>
-<h2 id="housekeeping">housekeeping</h2>
-<ul>
-<li>switch existing soak-tests to makopp</li>
-<li>cleanup leftovers from merge pal + uvpal</li>
-</ul>
 <h3 id="pivpn">pivpn</h3>
 <ul>
 <li>for phone and laptop</li>
@@ -353,21 +431,6 @@ if (!doNotTrack) {
 </blockquote>
 <h3 id="clang-container">clang container</h3>
 <p>i started some of this and got error s i forget about; so do fixem</p>
-<h2 id="pb--pbdear">pb / pbdear</h2>
-<blockquote>
-<p>want to start mid-December</p>
-</blockquote>
-<p>pbentt added new data types to the API</p>
-<p>pbdear needs to consume all data types in the API</p>
-<ul>
-<li>redork a pb inspector and stuff</li>
-<li>fixup the sd demo app thing so it works with pb
-<ul>
-<li>&hellip; or do a new workspace &hellip;</li>
-</ul>
-</li>
-<li>get the widgets all happy again and saving and loading</li>
-</ul>
 <h2 id="retro-goblin">retro-goblin</h2>
 <p>assess the slop i have and consider how to progress</p>
 <blockquote>
@@ -381,86 +444,6 @@ if (!doNotTrack) {
 <p>on build; contents are turned to .pdf with pandoc</p>
 <p>on commit/post/publish; same but also we attach the pdf</p>
 <p>commits to git and (other thatn working data) don&rsquo;t store nothing locallt</p>
-<h2 id="pulsar-test-tree">pulsar test-tree</h2>
-<p>do/make/build a plugin for pytest or p_test/gtest</p>
-<ul>
-<li>looks for .pulsar/test-tree/harness.yml</li>
-<li>does &ldquo;something&rdquo; to scan for test modules/cases</li>
-<li>&ldquo;module rebuild&rdquo; command</li>
-<li>run test/tree command</li>
-<li>rescan-command/button</li>
-</ul>
-<p><a href="https://gemini.google.com/app/72947c5b3f5bf28e?is_sa=1&amp;is_sa=1&amp;android-min-version=301356232&amp;ios-min-version=322.0&amp;campaign_id=bkws&amp;utm_source=sem&amp;utm_medium=paid-media&amp;utm_campaign=bkws&amp;pt=9008&amp;mt=8&amp;ct=p-growth-sem-bkws&amp;gclsrc=aw.ds&amp;gad_source=1&amp;gad_campaignid=20108148187&amp;gbraid=0AAAAApk5Bhk0DG4vVIpkcdLFBsQVwZxxm">https://gemini.google.com/app/72947c5b3f5bf28e?is_sa=1&amp;is_sa=1&amp;android-min-version=301356232&amp;ios-min-version=322.0&amp;campaign_id=bkws&amp;utm_source=sem&amp;utm_medium=paid-media&amp;utm_campaign=bkws&amp;pt=9008&amp;mt=8&amp;ct=p-growth-sem-bkws&amp;gclsrc=aw.ds&amp;gad_source=1&amp;gad_campaignid=20108148187&amp;gbraid=0AAAAApk5Bhk0DG4vVIpkcdLFBsQVwZxxm</a></p>
-<h2 id="pulsar-git-history-tree">pulsar git-history-tree</h2>
-<p>&hellip; maybe &hellip;</p>
-<ul>
-<li>show git-history with the tree/branch like VS code</li>
-<li>add these to nodes;
-<ul>
-<li>merge into current branch</li>
-<li>push to remote</li>
-<li>pull from remote</li>
-<li>create branch</li>
-<li>delete branch</li>
-<li>reset (hard|soft) to this commit</li>
-</ul>
-</li>
-<li>encourage git-fetch prune</li>
-<li>filter branches;
-<ul>
-<li><input checked="" disabled="" type="checkbox"> active</li>
-<li><input checked="" disabled="" type="checkbox"> local</li>
-<li><input disabled="" type="checkbox"> remotes w/local</li>
-<li><input checked="" disabled="" type="checkbox"> remotes w/active</li>
-<li><input checked="" disabled="" type="checkbox"> remotes descending from active</li>
-<li><input disabled="" type="checkbox"> remotes descending from local</li>
-<li><input checked="" disabled="" type="checkbox"> remotes parent of active</li>
-<li><input disabled="" type="checkbox"> remotes parent of local</li>
-</ul>
-</li>
-</ul>
-<h2 id="pulsar-cli-diff">pulsar cli-diff</h2>
-<p>bash together a plugin (or a patch to diff-view?) to use pulsar as the diff-tool</p>
-<p><a href="https://www.google.com/search?q=pulsar-edit+open+diff&amp;sca_esv=0c3e8db7a3588658&amp;sxsrf=AKL5yDhzLphvf6r7-y2m6G50QA9VZm4ldw%3A1796130778533&amp;ei=2scOa_TsH76qhbIP-7uEyAY&amp;biw=1920&amp;bih=969&amp;uact=5&amp;oq=pulsar-edit+open+diff&amp;gs_lp=Egxnd3Mtd2l6LXNlcnAiFXB1bHNhci1lZGl0IG9wZW4gZGlmZjIFEAAY7wUyBRAAGO8FMgUQABjvBTIFEAAY7wUyCBAAGIAEGKIESNYUUIoGWLAQcAF4AJABAJgBkgGgAfcGqgEDMi41uAEDyAEA-AEBmAIHoAKVBsICDhAAGIAEGIoFGIYDGLADwgIIEAAY7wUYsAPCAgsQABiABBiiBBiwA8ICBxAjGLACGCfCAggQIRigARjDBJgDAIgGAZAGCJIHAzIuNaAH0BWyBwMxLjW4B5AGwgcFMC4yLjXIBxeACAE&amp;sclient=gws-wiz-serp&amp;mstk=AUtExfBpanly1yZByZMdKaYsDcnUEU33J3F6KD8NsSE29Plzy6ggWoeJU7y2vd35NzmfwMHx6HmNCKuyP1aRj1EiqQ2N_qKYvPNyoSjRGOd6iQoofL1Sx2dsw6I7erxGbkkoN06YPbfirU_tIOeFPnM2hK6L7pJKXtroARD8zmw4htwfFMEER4y9NK7iC7LaKLwAM5CJcH-ltMZ3kUCg2E5ieXPHId7sGgx_Ql-j5yru9mElL-J8L4WZj4NcVum94in3Fkhx8zzs7h-CwPL5-iremPY2Pis_jhk3ku0UAumIsomsIBI6hLQ7achaI6SLWGP7iJe5v4EqE1pgATygMAnQE8Tl4uDueYAVWVT55avYGBnc14jl3twNq6FAinmkyJtMEKDDaBTqnlMFagf6tE3sjV8qVlPgHuybJA&amp;csuir=1&amp;aioh=3&amp;mtid=4ccOa4KbEYmkhbIPsZbf2QI&amp;udm=50#aof=1">https://www.google.com/search?q=pulsar-edit+open+diff&amp;sca_esv=0c3e8db7a3588658&amp;sxsrf=AKL5yDhzLphvf6r7-y2m6G50QA9VZm4ldw%3A1796130778533&amp;ei=2scOa_TsH76qhbIP-7uEyAY&amp;biw=1920&amp;bih=969&amp;uact=5&amp;oq=pulsar-edit+open+diff&amp;gs_lp=Egxnd3Mtd2l6LXNlcnAiFXB1bHNhci1lZGl0IG9wZW4gZGlmZjIFEAAY7wUyBRAAGO8FMgUQABjvBTIFEAAY7wUyCBAAGIAEGKIESNYUUIoGWLAQcAF4AJABAJgBkgGgAfcGqgEDMi41uAEDyAEA-AEBmAIHoAKVBsICDhAAGIAEGIoFGIYDGLADwgIIEAAY7wUYsAPCAgsQABiABBiiBBiwA8ICBxAjGLACGCfCAggQIRigARjDBJgDAIgGAZAGCJIHAzIuNaAH0BWyBwMxLjW4B5AGwgcFMC4yLjXIBxeACAE&amp;sclient=gws-wiz-serp&amp;mstk=AUtExfBpanly1yZByZMdKaYsDcnUEU33J3F6KD8NsSE29Plzy6ggWoeJU7y2vd35NzmfwMHx6HmNCKuyP1aRj1EiqQ2N_qKYvPNyoSjRGOd6iQoofL1Sx2dsw6I7erxGbkkoN06YPbfirU_tIOeFPnM2hK6L7pJKXtroARD8zmw4htwfFMEER4y9NK7iC7LaKLwAM5CJcH-ltMZ3kUCg2E5ieXPHId7sGgx_Ql-j5yru9mElL-J8L4WZj4NcVum94in3Fkhx8zzs7h-CwPL5-iremPY2Pis_jhk3ku0UAumIsomsIBI6hLQ7achaI6SLWGP7iJe5v4EqE1pgATygMAnQE8Tl4uDueYAVWVT55avYGBnc14jl3twNq6FAinmkyJtMEKDDaBTqnlMFagf6tE3sjV8qVlPgHuybJA&amp;csuir=1&amp;aioh=3&amp;mtid=4ccOa4KbEYmkhbIPsZbf2QI&amp;udm=50#aof=1</a></p>
-<h2 id="spood-webhooks">spood webhooks</h2>
-<blockquote>
-<p>delayed because i can do a post-push hook locally instead of a real webhook</p>
-</blockquote>
-<p>do webhooks from sr.ht</p>
-<ul>
-<li>have a semi-minimal project to setup the tunnel</li>
-<li>now need to &hellip; install the webhook?
-<ul>
-<li>needs more work; check the slops</li>
-<li>&hellip; then learn enough GraphQL</li>
-</ul>
-</li>
-<li>last step will be sub-processing this or bringing it into Spood and using Spood&rsquo;s setup</li>
-</ul>
-<h3 id="test-of-web">test of web</h3>
-<ul>
-<li>make the flask app log requests</li>
-<li>connect to sr.ht</li>
-<li>fire some nonsense from a nonsense repo</li>
-<li>check we/i got messages for;
-<ul>
-<li>new repo</li>
-<li>push</li>
-</ul>
-</li>
-</ul>
-<h3 id="test-parsing">test parsing</h3>
-<ul>
-<li>make/write unit tests to analyze whatever sr.ht is giving us for the params</li>
-</ul>
-<h3 id="wire-it-up">wire it up</h3>
-<ul>
-<li>when receive event</li>
-<li>check who sent it</li>
-<li>translate who/wat it is</li>
-<li>invoke the cron job (manually)</li>
-<li>&hellip; also; when invoking just-one-guy don&rsquo;t do the rest of the warm list, and, move that whole thing to cold</li>
-</ul>
 <h2 id="hunter--transcrypt-to-duktape">hunter / transcrypt to duktape</h2>
 <ul>
 <li>turn .py files into .js then typescript into .es5</li>
@@ -500,6 +483,76 @@ if (!doNotTrack) {
 </ul>
 </li>
 </ul>
+<h2 id="sd---i-mean-it-this-time">sd - i mean it this time</h2>
+<ul>
+<li>view-frame</li>
+<li>consolidate sokol and entt et al to ONE repo that i pull from</li>
+<li>palpd!</li>
+</ul>
+<h2 id="sd-3d-graph">sd 3d graph</h2>
+<ul>
+<li>do a fly-camera per scene-view</li>
+<li>draw 3d cube on enabled objects</li>
+<li>move/save/load that component as normal</li>
+<li>possibly do a dumb eel-pit impl</li>
+</ul>
+<h2 id="sd-models">sd models</h2>
+<ul>
+<li>load models somehow?</li>
+<li>bake-in assimp imported assets?</li>
+</ul>
+<h2 id="sd-recook">sd recook</h2>
+<ul>
+<li>load morrowind assets at runtime, but, keep/use enough &ldquo;anchor&rdquo; that the engine can preview them without intering them</li>
+<li>will need a morrowind install &hellip; but &hellip;</li>
+</ul>
+<h2 id="eel-pit">eel pit</h2>
+<p>big weird parallel jobs for entt</p>
+<ul>
+<li>get it in a branch, test some of it</li>
+<li>implement as dumb shallow approach (first)</li>
+<li>&hellip; might be just &ldquo;how i do it&rdquo; with/for the/a scene</li>
+<li>post for feedback</li>
+</ul>
+<h2 id="spood-webhooks">spood webhooks</h2>
+<blockquote>
+<p>delayed because i can do a post-push hook locally instead of a real webhook</p>
+</blockquote>
+<p>do webhooks from sr.ht</p>
+<ul>
+<li>have a semi-minimal project to setup the tunnel</li>
+<li>now need to &hellip; install the webhook?
+<ul>
+<li>needs more work; check the slops</li>
+<li>&hellip; then learn enough GraphQL</li>
+</ul>
+</li>
+<li>last step will be sub-processing this or bringing it into Spood and using Spood&rsquo;s setup</li>
+</ul>
+<h3 id="test-of-web">test of web</h3>
+<ul>
+<li>make the flask app log requests</li>
+<li>connect to sr.ht</li>
+<li>fire some nonsense from a nonsense repo</li>
+<li>check we/i got messages for;
+<ul>
+<li>new repo</li>
+<li>push</li>
+</ul>
+</li>
+</ul>
+<h3 id="test-parsing">test parsing</h3>
+<ul>
+<li>make/write unit tests to analyze whatever sr.ht is giving us for the params</li>
+</ul>
+<h3 id="wire-it-up">wire it up</h3>
+<ul>
+<li>when receive event</li>
+<li>check who sent it</li>
+<li>translate who/wat it is</li>
+<li>invoke the cron job (manually)</li>
+<li>&hellip; also; when invoking just-one-guy don&rsquo;t do the rest of the warm list, and, move that whole thing to cold</li>
+</ul>
 <h2 id="spood-import">spood import</h2>
 <p>import git changes into current branch as a tool</p>
 <ul>
@@ -524,30 +577,6 @@ if (!doNotTrack) {
 <li>&hellip; so &hellip; so pycode could buildup my big bad extension lib?</li>
 </ul>
 </li>
-</ul>
-<h2 id="sd---i-mean-it-this-time">sd - i mean it this time</h2>
-<ul>
-<li>view-frame</li>
-<li>consolidate sokol and entt et al to ONE repo that i pull from</li>
-<li>palpd!</li>
-</ul>
-<h2 id="sd-3d-graph">sd 3d graph</h2>
-<ul>
-<li>do a fly-camera per scene-view</li>
-<li>draw 3d cube on enabled objects</li>
-<li>move/save/load that component as normal</li>
-<li>possibly do a dumb eel-pit impl</li>
-</ul>
-<h2 id="sd-plg--rg">sd plg / rg</h2>
-<ul>
-<li>try the decorator/problem approach</li>
-<li>just map some basic structures; leave holes in place</li>
-<li>assume/enforce SSA in python code</li>
-</ul>
-<h2 id="sd-models">sd models</h2>
-<ul>
-<li>load models somehow?</li>
-<li>bake-in assimp imported assets?</li>
 </ul>
 <h2 id="palyml-yab">palyml yab</h2>
 <p>keep thinking this&rsquo;ll be more fun with</p>
@@ -583,23 +612,16 @@ if (!doNotTrack) {
 </ul>
 </li>
 </ul>
+<h2 id="sd-plg--rg">sd plg / rg</h2>
+<ul>
+<li>try the decorator/problem approach</li>
+<li>just map some basic structures; leave holes in place</li>
+<li>assume/enforce SSA in python code</li>
+</ul>
 <h2 id="sd-pure">sd pure</h2>
 <ul>
 <li>run purescript from within sd scripts</li>
 <li>ignore spago; just build it with purs?</li>
-</ul>
-<h2 id="sd-recook">sd recook</h2>
-<ul>
-<li>load morrowind assets at runtime, but, keep/use enough &ldquo;anchor&rdquo; that the engine can preview them without intering them</li>
-<li>will need a morrowind install &hellip; but &hellip;</li>
-</ul>
-<h2 id="eel-pit">eel pit</h2>
-<p>big weird parallel jobs for entt</p>
-<ul>
-<li>get it in a branch, test some of it</li>
-<li>implement as dumb shallow approach (first)</li>
-<li>&hellip; might be just &ldquo;how i do it&rdquo; with/for the/a scene</li>
-<li>post for feedback</li>
 </ul>
 <h2 id="pb--handle">pb / handle</h2>
 <p>do something so that we don&rsquo;t need to copy everything and can access fields by ref</p>
@@ -654,6 +676,47 @@ if (!doNotTrack) {
 <li>drop exports?</li>
 <li>merge fips-deck into fips itself</li>
 </ul>
+<h2 id="pulsar-git-history-tree">pulsar git-history-tree</h2>
+<p>&hellip; maybe &hellip;</p>
+<ul>
+<li>show git-history with the tree/branch like VS code</li>
+<li>add these to nodes;
+<ul>
+<li>merge into current branch</li>
+<li>push to remote</li>
+<li>pull from remote</li>
+<li>create branch</li>
+<li>delete branch</li>
+<li>reset (hard|soft) to this commit</li>
+</ul>
+</li>
+<li>encourage git-fetch prune</li>
+<li>filter branches;
+<ul>
+<li><input checked="" disabled="" type="checkbox"> active</li>
+<li><input checked="" disabled="" type="checkbox"> local</li>
+<li><input disabled="" type="checkbox"> remotes w/local</li>
+<li><input checked="" disabled="" type="checkbox"> remotes w/active</li>
+<li><input checked="" disabled="" type="checkbox"> remotes descending from active</li>
+<li><input disabled="" type="checkbox"> remotes descending from local</li>
+<li><input checked="" disabled="" type="checkbox"> remotes parent of active</li>
+<li><input disabled="" type="checkbox"> remotes parent of local</li>
+</ul>
+</li>
+</ul>
+<h2 id="pulsar-cli-diff">pulsar cli-diff</h2>
+<p>bash together a plugin (or a patch to diff-view?) to use pulsar as the diff-tool</p>
+<p><a href="https://www.google.com/search?q=pulsar-edit+open+diff&amp;sca_esv=0c3e8db7a3588658&amp;sxsrf=AKL5yDhzLphvf6r7-y2m6G50QA9VZm4ldw%3A1796130778533&amp;ei=2scOa_TsH76qhbIP-7uEyAY&amp;biw=1920&amp;bih=969&amp;uact=5&amp;oq=pulsar-edit+open+diff&amp;gs_lp=Egxnd3Mtd2l6LXNlcnAiFXB1bHNhci1lZGl0IG9wZW4gZGlmZjIFEAAY7wUyBRAAGO8FMgUQABjvBTIFEAAY7wUyCBAAGIAEGKIESNYUUIoGWLAQcAF4AJABAJgBkgGgAfcGqgEDMi41uAEDyAEA-AEBmAIHoAKVBsICDhAAGIAEGIoFGIYDGLADwgIIEAAY7wUYsAPCAgsQABiABBiiBBiwA8ICBxAjGLACGCfCAggQIRigARjDBJgDAIgGAZAGCJIHAzIuNaAH0BWyBwMxLjW4B5AGwgcFMC4yLjXIBxeACAE&amp;sclient=gws-wiz-serp&amp;mstk=AUtExfBpanly1yZByZMdKaYsDcnUEU33J3F6KD8NsSE29Plzy6ggWoeJU7y2vd35NzmfwMHx6HmNCKuyP1aRj1EiqQ2N_qKYvPNyoSjRGOd6iQoofL1Sx2dsw6I7erxGbkkoN06YPbfirU_tIOeFPnM2hK6L7pJKXtroARD8zmw4htwfFMEER4y9NK7iC7LaKLwAM5CJcH-ltMZ3kUCg2E5ieXPHId7sGgx_Ql-j5yru9mElL-J8L4WZj4NcVum94in3Fkhx8zzs7h-CwPL5-iremPY2Pis_jhk3ku0UAumIsomsIBI6hLQ7achaI6SLWGP7iJe5v4EqE1pgATygMAnQE8Tl4uDueYAVWVT55avYGBnc14jl3twNq6FAinmkyJtMEKDDaBTqnlMFagf6tE3sjV8qVlPgHuybJA&amp;csuir=1&amp;aioh=3&amp;mtid=4ccOa4KbEYmkhbIPsZbf2QI&amp;udm=50#aof=1">https://www.google.com/search?q=pulsar-edit+open+diff&amp;sca_esv=0c3e8db7a3588658&amp;sxsrf=AKL5yDhzLphvf6r7-y2m6G50QA9VZm4ldw%3A1796130778533&amp;ei=2scOa_TsH76qhbIP-7uEyAY&amp;biw=1920&amp;bih=969&amp;uact=5&amp;oq=pulsar-edit+open+diff&amp;gs_lp=Egxnd3Mtd2l6LXNlcnAiFXB1bHNhci1lZGl0IG9wZW4gZGlmZjIFEAAY7wUyBRAAGO8FMgUQABjvBTIFEAAY7wUyCBAAGIAEGKIESNYUUIoGWLAQcAF4AJABAJgBkgGgAfcGqgEDMi41uAEDyAEA-AEBmAIHoAKVBsICDhAAGIAEGIoFGIYDGLADwgIIEAAY7wUYsAPCAgsQABiABBiiBBiwA8ICBxAjGLACGCfCAggQIRigARjDBJgDAIgGAZAGCJIHAzIuNaAH0BWyBwMxLjW4B5AGwgcFMC4yLjXIBxeACAE&amp;sclient=gws-wiz-serp&amp;mstk=AUtExfBpanly1yZByZMdKaYsDcnUEU33J3F6KD8NsSE29Plzy6ggWoeJU7y2vd35NzmfwMHx6HmNCKuyP1aRj1EiqQ2N_qKYvPNyoSjRGOd6iQoofL1Sx2dsw6I7erxGbkkoN06YPbfirU_tIOeFPnM2hK6L7pJKXtroARD8zmw4htwfFMEER4y9NK7iC7LaKLwAM5CJcH-ltMZ3kUCg2E5ieXPHId7sGgx_Ql-j5yru9mElL-J8L4WZj4NcVum94in3Fkhx8zzs7h-CwPL5-iremPY2Pis_jhk3ku0UAumIsomsIBI6hLQ7achaI6SLWGP7iJe5v4EqE1pgATygMAnQE8Tl4uDueYAVWVT55avYGBnc14jl3twNq6FAinmkyJtMEKDDaBTqnlMFagf6tE3sjV8qVlPgHuybJA&amp;csuir=1&amp;aioh=3&amp;mtid=4ccOa4KbEYmkhbIPsZbf2QI&amp;udm=50#aof=1</a></p>
+<h2 id="pulsar-test-tree">pulsar test-tree</h2>
+<p>do/make/build a plugin for pytest or p_test/gtest</p>
+<ul>
+<li>looks for .pulsar/test-tree/harness.yml</li>
+<li>does &ldquo;something&rdquo; to scan for test modules/cases</li>
+<li>&ldquo;module rebuild&rdquo; command</li>
+<li>run test/tree command</li>
+<li>rescan-command/button</li>
+</ul>
+<p><a href="https://gemini.google.com/app/72947c5b3f5bf28e?is_sa=1&amp;is_sa=1&amp;android-min-version=301356232&amp;ios-min-version=322.0&amp;campaign_id=bkws&amp;utm_source=sem&amp;utm_medium=paid-media&amp;utm_campaign=bkws&amp;pt=9008&amp;mt=8&amp;ct=p-growth-sem-bkws&amp;gclsrc=aw.ds&amp;gad_source=1&amp;gad_campaignid=20108148187&amp;gbraid=0AAAAApk5Bhk0DG4vVIpkcdLFBsQVwZxxm">https://gemini.google.com/app/72947c5b3f5bf28e?is_sa=1&amp;is_sa=1&amp;android-min-version=301356232&amp;ios-min-version=322.0&amp;campaign_id=bkws&amp;utm_source=sem&amp;utm_medium=paid-media&amp;utm_campaign=bkws&amp;pt=9008&amp;mt=8&amp;ct=p-growth-sem-bkws&amp;gclsrc=aw.ds&amp;gad_source=1&amp;gad_campaignid=20108148187&amp;gbraid=0AAAAApk5Bhk0DG4vVIpkcdLFBsQVwZxxm</a></p>
 </div>
 				
 				<footer class="entry__footer">
