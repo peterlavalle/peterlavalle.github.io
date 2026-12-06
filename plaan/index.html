@@ -173,42 +173,20 @@ if (!doNotTrack) {
 <li>the example ; <a href="https://floooh.github.io/sokol-html5/player.html?name=saudio">https://floooh.github.io/sokol-html5/player.html?name=saudio</a></li>
 </ul>
 <h2 id="pb--pbentt">pb / pbentt</h2>
-<blockquote>
-<p>want to start mid-December</p>
-</blockquote>
 <ul>
-<li>make pb/pbd/damph3 work for entt stuff (somehow)</li>
-<li>this&rsquo;ll mean &hellip; reconciling the unstable address of components and other headaches</li>
-<li>&hellip; then dear will work - right?</li>
+<li><input disabled="" type="checkbox"> hierarchy view</li>
+<li><input disabled="" type="checkbox"> create ent popups</li>
+<li><input disabled="" type="checkbox"> register component types</li>
+<li><input disabled="" type="checkbox"> add / remove components</li>
+<li><input disabled="" type="checkbox"> save/load componetns/properties</li>
+<li><input disabled="" type="checkbox"> check scripting
+<ul>
+<li><input disabled="" type="checkbox"> component scripted as pointer</li>
 </ul>
-<p>ad-hoc entt::entity thing; treat entity as any other pointer?</p>
-<p>save/load <code>component&lt;T&gt;</code> refs or something &hellip; or &hellip;</p>
-<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4"><code class="language-c++" data-lang="c++"><span style="color:#66d9ef">namespace</span> pbentt
-{
-  <span style="color:#66d9ef">struct</span> <span style="color:#a6e22e">gallery</span>
-  {
-    entt<span style="color:#f92672">::</span>registry<span style="color:#f92672">&amp;</span> _reg;
-
-    <span style="color:#66d9ef">template</span><span style="color:#f92672">&lt;</span><span style="color:#66d9ef">class</span> <span style="color:#a6e22e">C</span><span style="color:#f92672">&gt;</span>
-    gallery<span style="color:#f92672">&amp;</span> expose();
-  };
-
-  <span style="color:#66d9ef">template</span><span style="color:#f92672">&lt;</span><span style="color:#66d9ef">class</span> <span style="color:#a6e22e">C</span><span style="color:#f92672">&gt;</span>
-  <span style="color:#66d9ef">struct</span> <span style="color:#a6e22e">c_ptr</span>
-  {
-    entt<span style="color:#f92672">::</span>registry<span style="color:#f92672">&amp;</span> _reg;
-    entt<span style="color:#f92672">::</span>entity _entity;
-
-    C<span style="color:#f92672">*</span> <span style="color:#66d9ef">operator</span> <span style="color:#f92672">-&gt;</span> ();
-    <span style="color:#66d9ef">const</span> C<span style="color:#f92672">*</span> <span style="color:#66d9ef">operator</span> <span style="color:#f92672">-&gt;</span> ()<span style="color:#66d9ef">const</span>;
-    <span style="color:#66d9ef">operator</span> <span style="color:#a6e22e">bool</span> () <span style="color:#66d9ef">const</span>;
-
-    <span style="color:#66d9ef">void</span> <span style="color:#a6e22e">attach</span>();
-    <span style="color:#66d9ef">void</span> <span style="color:#a6e22e">ensure</span>();
-    <span style="color:#66d9ef">void</span> <span style="color:#a6e22e">detach</span>();
-  };
-}
-</code></pre></div><h2 id="hgnest">hgnest</h2>
+</li>
+</ul>
+<p>&hellip; oh and use dear to inspec it all &hellip;</p>
+<h2 id="hgnest">hgnest</h2>
 <ul>
 <li>have folder
 <ul>
