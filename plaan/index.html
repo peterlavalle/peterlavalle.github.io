@@ -9,7 +9,7 @@
 	<script>(function(d,e){d[e]=d[e].replace("no-js","js");})(document.documentElement,"className");</script>
 	<meta name="description" content="">
 		<meta property="og:title" content=".plaan" />
-<meta property="og:description" content="contents bug pile  imgui paged wizard assets archive mount   on Deck  asset/resource thing brew/bake assets eel_pit - dumb hunter / transcrypt to duktape scene_edit copy/paste meta/name componentns sd models render_view eel_pit - good sd recook   sd pure housekeeping blog posts future work  vcfips / the way makopp dependencies makopp / bar-call beep-box side quest retro-goblin hgnest / another shugits prhg / a proecommit for hg and git nival fips-libs pyproject pivpn clang container panwrite spood import ufips / out with the old     ." />
+<meta property="og:description" content="contents Underway  assets archive mount   on Deck  asset/resource thing brew/bake assets eel_pit - dumb hunter / transcrypt to duktape scene_edit copy/paste meta/name componentns sd models render_view eel_pit - good sd recook   sd pure housekeeping blog posts future work  vcfips / don&rsquo;t pick at it vcfips / srclike - dash-names vcfips / srclike - libs in fips vcfips / the way / .idea/p-list.cmake makopp dependencies makopp / bar-call markdoc beep-box side quest retro-goblin hgnest / another shugits prhg / a proecommit for hg and git nival fips-libs pyproject pivpn clang container panwrite spood import ufips / out with the old     ." />
 <meta property="og:type" content="article" />
 <meta property="og:url" content="https://peterlavalle.github.io/plaan/" /><meta property="article:section" content="" />
 <meta property="article:published_time" content="2027-01-02T00:00:00+00:00" />
@@ -104,9 +104,8 @@ if (!doNotTrack) {
 	<nav id="TableOfContents">
   <ul>
     <li><a href="#contents">contents</a></li>
-    <li><a href="#bug-pile">bug pile</a>
+    <li><a href="#underway">Underway</a>
       <ul>
-        <li><a href="#imgui-paged-wizard">imgui paged wizard</a></li>
         <li><a href="#assets-archive-mount">assets archive mount</a></li>
       </ul>
     </li>
@@ -130,9 +129,13 @@ if (!doNotTrack) {
     <li><a href="#blog-posts">blog posts</a></li>
     <li><a href="#future-work">future work</a>
       <ul>
-        <li><a href="#vcfips--the-way">vcfips / the way</a></li>
+        <li><a href="#vcfips--dont-pick-at-it">vcfips / don&rsquo;t pick at it</a></li>
+        <li><a href="#vcfips--srclike---dash-names">vcfips / srclike - dash-names</a></li>
+        <li><a href="#vcfips--srclike---libs-in-fips">vcfips / srclike - libs in fips</a></li>
+        <li><a href="#vcfips--the-way--ideap-listcmake">vcfips / the way / <code>.idea/p-list.cmake</code></a></li>
         <li><a href="#makopp-dependencies">makopp dependencies</a></li>
         <li><a href="#makopp--bar-call">makopp / bar-call</a></li>
+        <li><a href="#markdoc">markdoc</a></li>
         <li><a href="#beep-box-side-quest">beep-box side quest</a></li>
         <li><a href="#retro-goblin">retro-goblin</a></li>
         <li><a href="#hgnest--another-shugits">hgnest / another shugits</a></li>
@@ -205,11 +208,7 @@ if (!doNotTrack) {
 </li>
 </ul>
 <p>&hellip; but currently &hellip;</p>
-<h2 id="bug-pile">bug pile</h2>
-<p>i need to fix these</p>
-<h3 id="imgui-paged-wizard">imgui paged wizard</h3>
-<p>&hellip; i have a plan on paper &hellip;</p>
-<p>need for setting up the mounteed things - probably will use elsewhere</p>
+<h2 id="underway">Underway</h2>
 <h3 id="assets-archive-mount">assets archive mount</h3>
 <p>this is a big one.
 i want to use a wizard and mount bsa failes as an external asset osurce</p>
@@ -331,6 +330,15 @@ i want to use a wizard and mount bsa failes as an external asset osurce</p>
 </ul>
 <h2 id="housekeeping">housekeeping</h2>
 <ul>
+<li>do/get hugo sites on codeberg for the projects
+<ul>
+<li>pal</li>
+<li>deck</li>
+<li>palyml</li>
+<li>pduk</li>
+</ul>
+</li>
+<li>run srceof fix as part of vcfips</li>
 <li>cleanup/auto-doc
 <ul>
 <li>pal.treeof</li>
@@ -360,9 +368,6 @@ i want to use a wizard and mount bsa failes as an external asset osurce</p>
 </ul>
 </li>
 </ul>
-<blockquote>
-<p>hoping for end of Nov</p>
-</blockquote>
 <h2 id="blog-posts">blog posts</h2>
 <p>always neglected</p>
 <ul>
@@ -382,16 +387,33 @@ i want to use a wizard and mount bsa failes as an external asset osurce</p>
 <li>damph3 post</li>
 </ul>
 <h2 id="future-work">future work</h2>
-<h3 id="vcfips--the-way">vcfips / the way</h3>
-<p>rewrite how i&rsquo;m creating CMakeLists</p>
+<h3 id="vcfips--dont-pick-at-it">vcfips / don&rsquo;t pick at it</h3>
 <ul>
-<li>overwrite the project root cmake</li>
-<li>read libs/frameworks from <code>fips.yml</code></li>
+<li>avoid overwriting file if it wouldn&rsquo;t be changed</li>
+</ul>
+<h3 id="vcfips--srclike---dash-names">vcfips / srclike - dash-names</h3>
+<ul>
 <li>change target names for {modname}.test to {modname}-test (it&rsquo;s friendlier)</li>
 <li>if there&rsquo;s a lib-with-code for a module; call it lib{modname}</li>
 <li>if there&rsquo;s a {modname}.app; call it {modname}</li>
 <li>anything else - use {modname}-{ext}</li>
-<li>avoid overwriting file if it wouldn&rsquo;t be changed</li>
+</ul>
+<h3 id="vcfips--srclike---libs-in-fips">vcfips / srclike - libs in fips</h3>
+<ul>
+<li>read libs/frameworks from <code>fips.yml</code>
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4"><code class="language-yaml" data-lang="yaml">...
+<span style="color:#f92672">link</span>:
+  <span style="color:#f92672">name</span>:
+    <span style="color:#f92672">stuff</span>: <span style="color:#ae81ff">that i link with that exact name</span>
+  <span style="color:#f92672">/pattern/</span>:
+    <span style="color:#ae81ff">stuff that&#39;s linked with for that pattern as well</span>
+</code></pre></div></li>
+</ul>
+<h3 id="vcfips--the-way--ideap-listcmake">vcfips / the way / <code>.idea/p-list.cmake</code></h3>
+<p>rewrite how i&rsquo;m creating CMakeLists</p>
+<ul>
+<li>use a file in .idea/ for any/all generated cmake lines AND do it at root</li>
+<li>overwrite the project root cmake</li>
 <li>strip down/rip-up the VerbAPI to be more/better</li>
 </ul>
 <h3 id="makopp-dependencies">makopp dependencies</h3>
@@ -438,7 +460,7 @@ i want to use a wizard and mount bsa failes as an external asset osurce</p>
 <div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4"><code class="language-yaml" data-lang="yaml">!<span style="color:#ae81ff">tag</span>
 <span style="color:#f92672">foo</span>: <span style="color:#ae81ff">bar</span>
 </code></pre></div><p>&hellip; and pass it (et al) to some other (configured) handler.</p>
-<h4 id="markdoc">markdoc</h4>
+<h3 id="markdoc">markdoc</h3>
 <p>write a bar-call to generate .md from the headers of files</p>
 <h3 id="beep-box-side-quest">beep-box side quest</h3>
 <p>replacing my desire for musagi (sorry)</p>
